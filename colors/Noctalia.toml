@@ -1,0 +1,31 @@
+[colors]
+ansi = [
+    "#121316",
+    "#ffb4ab",
+    "#e5b8e9",
+    "#bbc7db",
+    "#a6c9f5",
+    "#e5b8e9",
+    "#bbc7db",
+    "#e2e2e6",
+]
+background = "#121316"
+brights = [
+    "#8d9199",
+    "#ffb4ab",
+    "#e5b8e9",
+    "#bbc7db",
+    "#a6c9f5",
+    "#e5b8e9",
+    "#bbc7db",
+    "#e2e2e6",
+]
+cursor_bg = "#e2e2e6"
+cursor_border = "#e2e2e6"
+cursor_fg = "#121316"
+foreground = "#e2e2e6"
+selection_bg = "#43474e"
+selection_fg = "#c3c7cf"
+
+[metadata]
+name = "Noctalia"
