@@ -12,6 +12,11 @@ return {
 	},
 	window_background_opacity = 0.85,
 	default_prog = { "zsh", "-l" },
-	color_scheme_dirs = { "home/victor/.config/wezterm/colors" },
-	color_scheme = "Noctalia"
+	color_scheme_dirs = { "/home/victor/.config/wezterm/colors" },
+	color_scheme = "Noctalia",
+	keys = {
+		{ key = "V", mods = "CTRL|SHIFT", action = wezterm.action.PasteFrom("Clipboard") },
+		{ key = "C", mods = "CTRL|SHIFT", action = wezterm.action.CopyTo("Clipboard") },
+		{ key = "Insert", mods = "SHIFT", action = wezterm.action.PasteFrom("Clipboard") },
+	}
 }
